@@ -24,7 +24,6 @@ const initialForm = {
   // Special Offers
   canSendGreetings: false, canSendAssociateSpecialOffer: false,
   canSendOurSpecialOffers: false, statementOnline: false, mobileAlert: false,
-  // Behind the Scene (read-only display)
   status: '', openDate: '', closedDate: '', createdBy: '', modifiedBy: '',
   supervisedBy: '', createdOn: '', modifiedOn: '', supervisedOn: '',
 };
@@ -61,6 +60,7 @@ export default function ClientForm() {
     }
   };
 
+  // Add a few required field validations on Add action
   const handleAdd = () => {
     const requiredFields = [
       { key: 'clientId', label: 'Client ID', tab: 'Header' },
@@ -84,7 +84,6 @@ export default function ClientForm() {
     
     if (Object.keys(newErrors).length > 0) {
       setErrors(newErrors);
-      // Optional: you could switch to the tab that has the first error here
       const firstErrorKey = Object.keys(newErrors)[0];
       const errorField = requiredFields.find(f => f.key === firstErrorKey);
       if (errorField && errorField.tab !== 'Header' && errorField.tab !== activeTab) {

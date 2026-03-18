@@ -1,23 +1,10 @@
-import logo from './logo.svg';
 import './App.css';
+import ClientForm from './ClientForm';
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div className="App" style={{ minHeight: '100vh', background: '#c0c0c0', padding: '16px' }}>
+      <ClientForm />
     </div>
   );
 }

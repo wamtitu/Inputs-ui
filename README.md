@@ -73,5 +73,4 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 <img width="1402" height="937" alt="image" src="https://github.com/user-attachments/assets/e0a2b451-d615-4571-b656-7ca3a958693a" />
 <img width="1608" height="910" alt="image" src="https://github.com/user-attachments/assets/b70b0c80-5af4-40d8-8c72-0a26b34b107b" />
 
-<img width="1608" height="910" alt="image" src="https://github.com/user-attachments/assets/73840a18-2ec8-4167-a33c-883808fed62c" />
 
